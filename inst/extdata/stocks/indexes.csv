@@ -1,0 +1,16 @@
+id,name,country,currency,source,symbol,notes
+sp500,S&P 500,US,USD,stooq,^spx,Also on FRED as SP500
+nasdaq,Nasdaq Composite,US,USD,stooq,^ndq,Also on FRED as NASDAQCOM
+ftse100,FTSE 100,GB,GBP,stooq,^ukx,
+dax,DAX,DE,EUR,stooq,^dax,
+cac40,CAC 40,FR,EUR,stooq,^cac,
+ibex35,IBEX 35,ES,EUR,stooq,^ibex,
+ftsemib,FTSE MIB,IT,EUR,stooq,^fmib,
+aex,AEX,NL,EUR,stooq,^aex,
+smi,SMI,CH,CHF,stooq,^smi,
+nikkei225,Nikkei 225,JP,JPY,stooq,^nkx,Also on FRED as NIKKEI225
+hangseng,Hang Seng,HK,HKD,stooq,^hsi,
+kospi,KOSPI,KR,KRW,stooq,^kospi,
+allords,All Ordinaries,AU,AUD,stooq,^aor,
+tsx,S&P/TSX Composite,CA,CAD,stooq,^tsx,
+ibovespa,Ibovespa,BR,BRL,stooq,^bvp,

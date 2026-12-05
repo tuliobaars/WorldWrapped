@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Example Music</title>
+  <entry>
+    <title>Madonna announces a free beach concert in Rio</title>
+    <link rel="alternate" href="https://music.example.com/madonna-rio"/>
+    <id>tag:music.example.com,2024:1</id>
+    <published>2024-05-02T10:15:00+02:00</published>
+    <summary type="html">&lt;p&gt;The show will be at Copacabana, Brazil.&lt;/p&gt;</summary>
+    <category term="Brazil"/>
+  </entry>
+  <entry>
+    <title>Opinion: the Oscars got it wrong</title>
+    <link href="https://music.example.com/opinion/oscars"/>
+    <updated>2024-03-11T01:00:00Z</updated>
+    <content>Academy Awards night review.</content>
+  </entry>
+</feed>

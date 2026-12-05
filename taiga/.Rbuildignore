@@ -1,0 +1,11 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^\.gitignore$
+^LICENSE\.md$
+^README\.md$
+^VERIFICATION\.md$
+^tools$
+^doc$
+^Meta$
+^renv$
+^renv\.lock$

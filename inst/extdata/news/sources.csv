@@ -1,0 +1,20 @@
+id,name,domain,country,language,ownership,owner,focus,connector,feed,key_env,lean,lean_source,notes
+guardian,The Guardian,theguardian.com,GB,en,Trust-owned,Scott Trust,General,guardian_api,https://content.guardianapis.com/search,GUARDIAN_API_KEY,,,"Open Platform API; the key ""test"" works for light use. The shipped snapshot comes from it."
+bbc,BBC News,bbc.co.uk,GB,en,Public broadcaster,BBC (licence fee),General,rss,https://feeds.bbci.co.uk/news/world/rss.xml,,,,World section feed.
+aljazeera,Al Jazeera English,aljazeera.com,QA,en,State-funded,Al Jazeera Media Network (Qatar),General,rss,https://www.aljazeera.com/xml/rss/all.xml,,,,
+nyt,The New York Times,nytimes.com,US,en,Listed company,The New York Times Company,General,rss,https://rss.nytimes.com/services/xml/rss/nyt/World.xml,,,,World section feed.
+npr,NPR,npr.org,US,en,Non-profit,National Public Radio,General,rss,https://feeds.npr.org/1001/rss.xml,,,,News feed.
+dw,Deutsche Welle,dw.com,DE,en,Public broadcaster,Federal budget of Germany,General,rss,https://rss.dw.com/rdf/rss-en-all,,,,RDF feed (RSS 1.0).
+france24,France 24,france24.com,FR,en,Public broadcaster,France Medias Monde (state-owned),General,rss,https://www.france24.com/en/rss,,,,
+cbc,CBC News,cbc.ca,CA,en,Public broadcaster,Canadian Broadcasting Corporation,General,rss,https://www.cbc.ca/webfeed/rss/rss-world,,,,World section feed.
+abc_au,ABC News (Australia),abc.net.au,AU,en,Public broadcaster,Australian Broadcasting Corporation,General,rss,https://www.abc.net.au/news/feed/51120/rss.xml,,,,Top stories feed.
+g1,g1 (Globo),g1.globo.com,BR,pt,Private company,Grupo Globo,General,rss,https://g1.globo.com/rss/g1/,,,,Portuguese: topic names match; some topic words do not.
+elpais,El Pais,elpais.com,ES,es,Listed company,PRISA,General,rss,https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada,,,,Spanish: topic names match; some topic words do not.
+lemonde,Le Monde,lemonde.fr,FR,fr,Private company,Groupe Le Monde,General,rss,https://www.lemonde.fr/rss/une.xml,,,,French: topic names match; some topic words do not.
+billboard,Billboard,billboard.com,US,en,Private company,Penske Media,Music,rss,https://www.billboard.com/feed/,,,,
+rollingstone,Rolling Stone,rollingstone.com,US,en,Private company,Penske Media,Music,rss,https://www.rollingstone.com/feed/,,,,
+nme,NME,nme.com,GB,en,Private company,NME Networks,Music,rss,https://www.nme.com/feed,,,,
+pitchfork,Pitchfork,pitchfork.com,US,en,Private company,Conde Nast,Music,rss,https://pitchfork.com/feed/feed-news/rss,,,,
+mbw,Music Business Worldwide,musicbusinessworldwide.com,GB,en,Private company,Music Business Worldwide,Music,rss,https://www.musicbusinessworldwide.com/feed/,,,,
+gdelt,GDELT (many outlets),gdeltproject.org,,,Aggregator,The GDELT Project,General,gdelt,https://api.gdeltproject.org/api/v2/doc/doc,,,,"DOC 2.0 API: articles from outlets worldwide for the last three months, with each outlet's country and language."
+newsapi,NewsAPI (many outlets),newsapi.org,,,Aggregator,NewsAPI.org,General,newsapi,https://newsapi.org/v2/everything,NEWSAPI_KEY,,,Needs a key (free for development).

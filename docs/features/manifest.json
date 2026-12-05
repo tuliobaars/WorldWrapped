@@ -1,0 +1,210 @@
+[
+  {
+    "file": "01-hero.jpg",
+    "title": "Hero",
+    "caption": "The headline promise, count-up stats and the period chips.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "02-wrapped.jpg",
+    "title": "Wrapped deck",
+    "caption": "Seventeen story cards, built in R from the data; autoplay with progress bars.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "03-glance.jpg",
+    "title": "At a glance",
+    "caption": "Big-number tiles with mini charts (lumenJourney's glance).",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "04-journey.jpg",
+    "title": "The journey",
+    "caption": "One dot per country, re-sorted at each scroll step.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "05-trends.jpg",
+    "title": "Trends",
+    "caption": "The world's mood day by day, with the happiest and gloomiest days marked.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "11-events.jpg",
+    "title": "Events lab",
+    "caption": "A curated event tested: the verdict, adjusted for eight measures.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "12-events-detail.jpg",
+    "title": "Events lab: the evidence",
+    "caption": "The fingerprint and the days around the event.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "13-events-news.jpg",
+    "title": "Events lab: in the news",
+    "caption": "An event found in a spike of Guardian coverage, with its headlines.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "14-events-songs.jpg",
+    "title": "Events lab: the songs",
+    "caption": "One dot per country, and the songs that rose: here, a Kanye West album explains the spike.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "15-explore-checks.jpg",
+    "title": "Explore: the checks",
+    "caption": "Every upload is checked for security, format and consistency first.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "16-explore-markets.jpg",
+    "title": "Explore: across countries",
+    "caption": "Your data against the charts, one dot per country (here: day length).",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "17-explore-refused.jpg",
+    "title": "Explore: refused",
+    "caption": "A file carrying a spreadsheet formula is refused before anything is read.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "18-news-desk.jpg",
+    "title": "News desk",
+    "caption": "Every story the desk read, week by week, with how many outlets and sources are in the build.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "19-news-stories.jpg",
+    "title": "News desk: the stories",
+    "caption": "Story cards: who told it (here, the framing), how loud it was, where, blind spots, and what the charts did.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "20-news-story.jpg",
+    "title": "News desk: one story",
+    "caption": "A story opened: coverage day by day, who told it, where, blind spots, the charts' reaction, the headlines.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "21-news-sources.jpg",
+    "title": "News desk: the sources",
+    "caption": "The registry: 19 sources with their country, ownership and connector. Lean is not rated.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "22-explore-json.jpg",
+    "title": "Explore: a Spotify history (JSON)",
+    "caption": "A Spotify extended streaming history, recognised and flattened; personal fields left out.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "23-you.jpg",
+    "title": "You",
+    "caption": "A Spotify listening history (made up), read in the browser: numbers, top songs with previews, top artists.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "24-you-charts.jpg",
+    "title": "You and the charts",
+    "caption": "Your sound against your country's charts and the world's, taste twins, early finds.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "25-stocks.jpg",
+    "title": "Stock markets",
+    "caption": "Market crashes tested as events; the index experiments wait for index data.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "26-preview.jpg",
+    "title": "A preview",
+    "caption": "The anthem's record plays a 30-second preview through Spotify's player, in the dock (offline here, so the player cannot load).",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "06-markets.jpg",
+    "title": "Countries",
+    "caption": "Comparing one country with the world: the verdict and the key numbers.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "07-sound.jpg",
+    "title": "The sound",
+    "caption": "The hit formula: pick both axes; bubble size is reach.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "08-song.jpg",
+    "title": "A song's journey",
+    "caption": "The song sheet: where one song charted, market by market.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "dark"
+  },
+  {
+    "file": "09-paper-glance.jpg",
+    "title": "Paper theme",
+    "caption": "The editorial light theme (lumenJourney paper).",
+    "provenance": "live",
+    "source": "html",
+    "theme": "paper"
+  },
+  {
+    "file": "10-paper-markets.jpg",
+    "title": "Paper theme: countries",
+    "caption": "Japan against South Korea, in the paper theme.",
+    "provenance": "live",
+    "source": "html",
+    "theme": "paper"
+  }
+]

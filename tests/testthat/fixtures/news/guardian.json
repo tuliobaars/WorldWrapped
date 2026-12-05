@@ -1,0 +1,8 @@
+{"response":{"status":"ok","total":2,"results":[
+ {"id":"music/2024/jul/23/amy","type":"article","sectionName":"Music","webPublicationDate":"2024-07-23T05:00:12Z",
+  "webTitle":"Amy Winehouse biopic tops UK box office","webUrl":"https://www.theguardian.com/music/2024/jul/23/amy",
+  "fields":{"trailText":"Back to Black drew crowds across Britain"},"tags":[{"webTitle":"Amy Winehouse"},{"webTitle":"UK news"}]},
+ {"id":"film/2024/jul/22/x","type":"article","sectionName":"Film","webPublicationDate":"2024-07-22T22:30:00Z",
+  "webTitle":"A film about something else","webUrl":"https://www.theguardian.com/film/2024/jul/22/x",
+  "fields":{"trailText":"It mentions a singer only in passing"},"tags":[]}
+]}}

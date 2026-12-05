@@ -1,0 +1,70 @@
+id,name,start,end,category,places,description,reference
+christmas-2023,Christmas 2023,2023-12-24,2023-12-26,Holiday & culture,ALL,Christmas Eve to Boxing Day,Christmas
+new-year-2024,New Year 2024,2023-12-31,2024-01-01,Holiday & culture,ALL,New Year's Eve and Day,New Year's Day
+christmas-2024,Christmas 2024,2024-12-24,2024-12-26,Holiday & culture,ALL,Christmas Eve to Boxing Day,Christmas
+new-year-2025,New Year 2025,2024-12-31,2025-01-01,Holiday & culture,ALL,New Year's Eve and Day,New Year's Day
+valentines-2024,Valentine's Day 2024,2024-02-14,2024-02-14,Holiday & culture,ALL,,Valentine's Day
+valentines-2025,Valentine's Day 2025,2025-02-14,2025-02-14,Holiday & culture,ALL,,Valentine's Day
+halloween-2024,Halloween 2024,2024-10-31,2024-10-31,Holiday & culture,US CA GB IE,,Halloween
+thanksgiving-2023,Thanksgiving 2023 (US),2023-11-23,2023-11-26,Holiday & culture,US,Thanksgiving weekend,Thanksgiving (United States)
+thanksgiving-2024,Thanksgiving 2024 (US),2024-11-28,2024-12-01,Holiday & culture,US,Thanksgiving weekend,Thanksgiving (United States)
+carnival-2024,Carnival 2024 (Brazil),2024-02-09,2024-02-14,Holiday & culture,BR,Friday to Ash Wednesday,Brazilian Carnival
+carnival-2025,Carnival 2025 (Brazil),2025-02-28,2025-03-05,Holiday & culture,BR,Friday to Ash Wednesday,Brazilian Carnival
+lunar-new-year-2024,Lunar New Year 2024,2024-02-09,2024-02-12,Holiday & culture,HK TW SG MY VN KR,Year of the Dragon (10 February),Chinese New Year
+lunar-new-year-2025,Lunar New Year 2025,2025-01-28,2025-01-31,Holiday & culture,HK TW SG MY VN KR,Year of the Snake (29 January),Chinese New Year
+dia-de-muertos-2024,Day of the Dead 2024,2024-11-01,2024-11-02,Holiday & culture,MX,,Day of the Dead
+diwali-2023,Diwali 2023,2023-11-12,2023-11-13,Religion,IN,,Diwali
+diwali-2024,Diwali 2024,2024-10-31,2024-11-01,Religion,IN,,Diwali
+ramadan-2024,Ramadan 2024,2024-03-11,2024-04-09,Religion,AE SA EG MA ID MY PK TR,Dates vary by a day between countries,Ramadan
+eid-al-fitr-2024,Eid al-Fitr 2024,2024-04-10,2024-04-12,Religion,AE SA EG MA ID MY PK TR,,Eid al-Fitr
+ramadan-2025,Ramadan 2025,2025-03-01,2025-03-29,Religion,AE SA EG MA ID MY PK TR,Dates vary by a day between countries,Ramadan
+eid-al-fitr-2025,Eid al-Fitr 2025,2025-03-30,2025-04-01,Religion,AE SA EG MA ID MY PK TR,,Eid al-Fitr
+pope-francis-death,Death of Pope Francis,2025-04-21,2025-04-26,Religion,IT ES PT PL IE PH region:Latin_America,From his death to the funeral,Death and funeral of Pope Francis
+pope-leo-xiv,Election of Pope Leo XIV,2025-05-08,2025-05-11,Religion,IT ES PT PL IE PH US region:Latin_America,Robert Prevost elected on 8 May,2025 papal conclave
+grammys-2024,Grammy Awards 2024,2024-02-04,2024-02-06,Music & awards,US,66th Annual Grammy Awards,66th Annual Grammy Awards
+grammys-2025,Grammy Awards 2025,2025-02-02,2025-02-04,Music & awards,US,67th Annual Grammy Awards,67th Annual Grammy Awards
+super-bowl-2024,Super Bowl LVIII (Usher),2024-02-11,2024-02-13,Music & awards,US,Halftime show by Usher,Super Bowl LVIII
+super-bowl-2025,Super Bowl LIX (Kendrick Lamar),2025-02-09,2025-02-11,Music & awards,US,Halftime show by Kendrick Lamar,Super Bowl LIX
+eurovision-2024,Eurovision 2024 (Malmo),2024-05-07,2024-05-13,Music & awards,region:Europe IL AU,Semi-finals and final (11 May); won by Nemo for Switzerland,Eurovision Song Contest 2024
+eurovision-2025,Eurovision 2025 (Basel),2025-05-13,2025-05-19,Music & awards,region:Europe IL AU,Semi-finals and final (17 May); won by JJ for Austria,Eurovision Song Contest 2025
+bob-marley-one-love,Bob Marley: One Love (film),2024-02-14,2024-02-27,Music & awards,US GB,The biopic's release,Bob Marley: One Love
+back-to-black-uk,Back to Black (Amy Winehouse film),2024-04-12,2024-04-25,Music & awards,GB IE,The biopic's UK release,Back to Black (film)
+ttpd-release,Taylor Swift: The Tortured Poets Department,2024-04-19,2024-04-25,Music release,ALL,Album release week,The Tortured Poets Department
+hmhas-release,Billie Eilish: Hit Me Hard and Soft,2024-05-17,2024-05-23,Music release,ALL,Album release week,Hit Me Hard and Soft
+short-n-sweet-release,Sabrina Carpenter: Short n' Sweet,2024-08-23,2024-08-29,Music release,ALL,Album release week,Short n' Sweet
+apt-release,ROSE and Bruno Mars: APT.,2024-10-18,2024-10-24,Music release,ALL,Single release week,Apt. (song)
+gnx-release,Kendrick Lamar: GNX,2024-11-22,2024-11-28,Music release,ALL,Album release week,GNX (album)
+dtmf-release,Bad Bunny: Debi Tirar Mas Fotos,2025-01-05,2025-01-11,Music release,ALL,Album release week,Debi Tirar Mas Fotos
+mayhem-release,Lady Gaga: Mayhem,2025-03-07,2025-03-13,Music release,ALL,Album release week,Mayhem (Lady Gaga album)
+liam-payne-death,Death of Liam Payne,2024-10-16,2024-10-22,Celebrity & news,ALL,The former One Direction member died in Buenos Aires,Death of Liam Payne
+quincy-jones-death,Death of Quincy Jones,2024-11-03,2024-11-09,Celebrity & news,US,,Quincy Jones
+diddy-arrest,Arrest of Sean Combs,2024-09-16,2024-09-22,Celebrity & news,US,,Sean Combs
+afcon-2024,Africa Cup of Nations 2024,2024-01-13,2024-02-11,Sport,NG ZA EG MA,Hosted by Ivory Coast,2023 Africa Cup of Nations
+euro-2024,UEFA Euro 2024,2024-06-14,2024-07-14,Sport,region:Europe,Hosted by Germany; won by Spain,UEFA Euro 2024
+copa-america-2024,Copa America 2024,2024-06-20,2024-07-14,Sport,region:Latin_America US CA,Hosted by the United States; won by Argentina,2024 Copa America
+paris-olympics,Paris 2024 Olympics (host),2024-07-26,2024-08-11,Sport,FR,The host country,2024 Summer Olympics
+milei-inauguration,Javier Milei takes office,2023-12-10,2023-12-12,Politics,AR,,Presidency of Javier Milei
+mexico-election-2024,Mexican general election,2024-06-02,2024-06-04,Politics,MX,Claudia Sheinbaum elected,2024 Mexican general election
+india-results-2024,Indian general election results,2024-06-04,2024-06-06,Politics,IN,Counting day,2024 Indian general election
+uk-election-2024,UK general election,2024-07-04,2024-07-06,Politics,GB,,2024 United Kingdom general election
+us-election-2024,US presidential election,2024-11-05,2024-11-08,Politics,US,,2024 United States presidential election
+korea-martial-law,South Korea martial law crisis,2024-12-03,2024-12-14,Politics,KR,From the declaration to the impeachment vote,2024 South Korean martial law crisis
+noto-earthquake,Noto earthquake,2024-01-01,2024-01-07,Disaster & weather,JP,,2024 Noto earthquake
+hualien-earthquake,Hualien earthquake,2024-04-03,2024-04-09,Disaster & weather,TW,,2024 Hualien earthquake
+rs-floods,Rio Grande do Sul floods,2024-04-29,2024-05-20,Disaster & weather,BR,,2024 Rio Grande do Sul floods
+storm-boris,Storm Boris,2024-09-12,2024-09-19,Disaster & weather,CZ PL AT RO SK HU,Floods in central Europe,Storm Boris
+hurricane-helene,Hurricane Helene,2024-09-26,2024-10-02,Disaster & weather,US,,Hurricane Helene
+hurricane-milton,Hurricane Milton,2024-10-09,2024-10-13,Disaster & weather,US,,Hurricane Milton
+valencia-floods,Valencia floods (DANA),2024-10-29,2024-11-05,Disaster & weather,ES,,2024 Spanish floods
+la-wildfires,Los Angeles wildfires,2025-01-07,2025-01-31,Disaster & weather,US,,January 2025 Southern California wildfires
+myanmar-earthquake,Myanmar earthquake (felt in Bangkok),2025-03-28,2025-04-03,Disaster & weather,TH,,2025 Myanmar earthquake
+iran-strikes-2024-04,Iran's strikes on Israel (April),2024-04-13,2024-04-16,Conflict & security,IL,,April 2024 Iranian strikes against Israel
+iran-strikes-2024-10,Iran's strikes on Israel (October),2024-10-01,2024-10-04,Conflict & security,IL,,October 2024 Iranian strikes against Israel
+magdeburg-attack,Magdeburg Christmas market attack,2024-12-20,2024-12-23,Conflict & security,DE,,2024 Magdeburg car attack
+new-orleans-attack,New Orleans truck attack,2025-01-01,2025-01-04,Conflict & security,US,,2025 New Orleans truck attack
+india-pakistan-2025,India and Pakistan conflict,2025-05-07,2025-05-10,Conflict & security,IN PK,Strikes and ceasefire,2025 India-Pakistan conflict
+cop28,COP28 (Dubai),2023-11-30,2023-12-13,Climate,AE,,2023 United Nations Climate Change Conference
+stock-crash-2024-08,Global stock market crash,2024-08-02,2024-08-06,Economy & markets,JP US KR TW,"Weak US jobs data and the unwinding of the yen carry trade: the Nikkei 225 fell 12.4% on 5 August, its worst day since 1987",Stock market crash of 5 August 2024
+fed-selloff-2024-12,Fed signals fewer rate cuts,2024-12-18,2024-12-19,Economy & markets,US,The S&P 500 fell about 3% on 18 December after the Federal Reserve's projections,Federal Reserve meeting of 18 December 2024
+deepseek-selloff-2025,DeepSeek AI selloff,2025-01-27,2025-01-28,Economy & markets,US,A low-cost Chinese AI model wiped about 17% off Nvidia in a day and sank the Nasdaq,DeepSeek (January 2025 market reaction)
+tariff-crash-2025-04,Tariff stock market crash,2025-04-03,2025-04-09,Economy & markets,ALL,"After the US tariffs announced on 2 April, world stock markets fell for three sessions; a 90-day pause on 9 April set off a record rally",2025 stock market crash

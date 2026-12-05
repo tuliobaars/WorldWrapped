@@ -1,0 +1,13 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+# caches live in tools::R_user_dir("WorldWrapped", "cache"), not in the project
+data/cache/
+# macOS metadata
+.DS_Store
+__MACOSX/
+._*
+# R CMD check / build output
+WorldWrapped.Rcheck/
+*.tar.gz

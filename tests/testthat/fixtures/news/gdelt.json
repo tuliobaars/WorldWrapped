@@ -1,0 +1,5 @@
+{"articles":[
+ {"url":"https://www.example-news.com/tsunami-warning","url_mobile":"","title":"Tsunami warning lifted after quake","seendate":"20250730T043000Z","socialimage":"","domain":"example-news.com","language":"English","sourcecountry":"United States"},
+ {"url":"https://noticias.example.br/tsunami","url_mobile":"","title":"Alerta de tsunami no Pacifico","seendate":"20250730T050000Z","socialimage":"","domain":"noticias.example.br","language":"Portuguese","sourcecountry":"Brazil"},
+ {"url":"https://www.example-news.com/weather","url_mobile":"","title":"Sunny week ahead","seendate":"20250730T060000Z","socialimage":"","domain":"example-news.com","language":"English","sourcecountry":"United States"}
+]}

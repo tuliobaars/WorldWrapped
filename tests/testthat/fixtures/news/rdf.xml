@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://purl.org/rss/1.0/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel rdf:about="https://dw.example/"><title>DW example</title></channel>
+  <item rdf:about="https://dw.example/heatwave">
+    <title>Heat wave grips southern Europe</title>
+    <link>https://dw.example/heatwave</link>
+    <description>Temperatures top 40C in Spain.</description>
+    <dc:date>2024-07-18T06:00:00Z</dc:date>
+    <dc:subject>Spain</dc:subject>
+  </item>
+</rdf:RDF>

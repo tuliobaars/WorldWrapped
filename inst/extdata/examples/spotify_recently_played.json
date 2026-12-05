@@ -1,0 +1,2186 @@
+{
+  "items": [
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Kendrick Lamar",
+              "type": "artist"
+            }
+          ],
+          "name": "GNX",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Kendrick Lamar",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 177598,
+        "explicit": true,
+        "id": "2CGNAOSuO1MEFCbBRgUzjd",
+        "is_local": false,
+        "name": "Luther",
+        "popularity": 86,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:2CGNAOSuO1MEFCbBRgUzjd"
+      },
+      "played_at": "2025-01-05T20:40:50.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Kendrick Lamar",
+              "type": "artist"
+            }
+          ],
+          "name": "GNX",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Kendrick Lamar",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 177598,
+        "explicit": true,
+        "id": "2CGNAOSuO1MEFCbBRgUzjd",
+        "is_local": false,
+        "name": "Luther",
+        "popularity": 86,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:2CGNAOSuO1MEFCbBRgUzjd"
+      },
+      "played_at": "2025-01-05T18:48:08.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Kendrick Lamar",
+              "type": "artist"
+            }
+          ],
+          "name": "GNX",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Kendrick Lamar",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 177598,
+        "explicit": true,
+        "id": "2CGNAOSuO1MEFCbBRgUzjd",
+        "is_local": false,
+        "name": "Luther",
+        "popularity": 86,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:2CGNAOSuO1MEFCbBRgUzjd"
+      },
+      "played_at": "2025-01-05T13:50:03.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Sabrina Carpenter",
+              "type": "artist"
+            }
+          ],
+          "name": "Short n' Sweet",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Sabrina Carpenter",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 175459,
+        "explicit": false,
+        "id": "2qSkIjg1o9h3YT9RAgYN75",
+        "is_local": false,
+        "name": "Espresso",
+        "popularity": 81,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:2qSkIjg1o9h3YT9RAgYN75"
+      },
+      "played_at": "2025-01-04T15:13:27.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "ROSÉ",
+              "type": "artist"
+            }
+          ],
+          "name": "rosie",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "ROSÉ",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 169917,
+        "explicit": false,
+        "id": "5vNRhkKd0yEAg8suGBpjeY",
+        "is_local": false,
+        "name": "APT.",
+        "popularity": 83,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:5vNRhkKd0yEAg8suGBpjeY"
+      },
+      "played_at": "2025-01-03T21:25:22.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "ROSÉ",
+              "type": "artist"
+            }
+          ],
+          "name": "rosie",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "ROSÉ",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 169917,
+        "explicit": false,
+        "id": "5vNRhkKd0yEAg8suGBpjeY",
+        "is_local": false,
+        "name": "APT.",
+        "popularity": 83,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:5vNRhkKd0yEAg8suGBpjeY"
+      },
+      "played_at": "2025-01-03T04:36:12.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "ROSÉ",
+              "type": "artist"
+            }
+          ],
+          "name": "rosie",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "ROSÉ",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 169917,
+        "explicit": false,
+        "id": "5vNRhkKd0yEAg8suGBpjeY",
+        "is_local": false,
+        "name": "APT.",
+        "popularity": 83,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:5vNRhkKd0yEAg8suGBpjeY"
+      },
+      "played_at": "2025-01-02T21:11:21.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "The Weeknd",
+              "type": "artist"
+            }
+          ],
+          "name": "Hurry Up Tomorrow",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "The Weeknd",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 256000,
+        "explicit": false,
+        "id": "0FIDCNYYjNvPVimz5icugS",
+        "is_local": false,
+        "name": "Timeless",
+        "popularity": 85,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:0FIDCNYYjNvPVimz5icugS"
+      },
+      "played_at": "2024-12-31T11:08:58.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "ROSÉ",
+              "type": "artist"
+            }
+          ],
+          "name": "rosie",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "ROSÉ",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 169917,
+        "explicit": false,
+        "id": "5vNRhkKd0yEAg8suGBpjeY",
+        "is_local": false,
+        "name": "APT.",
+        "popularity": 83,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:5vNRhkKd0yEAg8suGBpjeY"
+      },
+      "played_at": "2025-01-05T11:52:14.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Billie Eilish",
+              "type": "artist"
+            }
+          ],
+          "name": "HIT ME HARD AND SOFT",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Billie Eilish",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 210373,
+        "explicit": false,
+        "id": "6dOtVTDdiauQNBQEDOtlAB",
+        "is_local": false,
+        "name": "Birds of a Feather",
+        "popularity": 82,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:6dOtVTDdiauQNBQEDOtlAB"
+      },
+      "played_at": "2025-01-05T08:43:28.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Chappell Roan",
+              "type": "artist"
+            }
+          ],
+          "name": "Good Luck, Babe!",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Chappell Roan",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 218423,
+        "explicit": false,
+        "id": "0WbMK4wrZ1wFSty9F7FCgu",
+        "is_local": false,
+        "name": "Good Luck, Babe!",
+        "popularity": 88,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:0WbMK4wrZ1wFSty9F7FCgu"
+      },
+      "played_at": "2025-01-04T18:24:41.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Lady Gaga",
+              "type": "artist"
+            }
+          ],
+          "name": "Die With A Smile",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Lady Gaga",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 251667,
+        "explicit": false,
+        "id": "2plbrEY59IikOBgBGLjaoe",
+        "is_local": false,
+        "name": "Die With A Smile",
+        "popularity": 84,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:2plbrEY59IikOBgBGLjaoe"
+      },
+      "played_at": "2025-01-04T06:22:38.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Lady Gaga",
+              "type": "artist"
+            }
+          ],
+          "name": "Die With A Smile",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Lady Gaga",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 251667,
+        "explicit": false,
+        "id": "2plbrEY59IikOBgBGLjaoe",
+        "is_local": false,
+        "name": "Die With A Smile",
+        "popularity": 84,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:2plbrEY59IikOBgBGLjaoe"
+      },
+      "played_at": "2025-01-04T03:27:24.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "The Weeknd",
+              "type": "artist"
+            }
+          ],
+          "name": "Hurry Up Tomorrow",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "The Weeknd",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 256000,
+        "explicit": false,
+        "id": "0FIDCNYYjNvPVimz5icugS",
+        "is_local": false,
+        "name": "Timeless",
+        "popularity": 85,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:0FIDCNYYjNvPVimz5icugS"
+      },
+      "played_at": "2025-01-03T23:31:37.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Sabrina Carpenter",
+              "type": "artist"
+            }
+          ],
+          "name": "Short n' Sweet",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Sabrina Carpenter",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 175459,
+        "explicit": false,
+        "id": "2qSkIjg1o9h3YT9RAgYN75",
+        "is_local": false,
+        "name": "Espresso",
+        "popularity": 81,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:2qSkIjg1o9h3YT9RAgYN75"
+      },
+      "played_at": "2025-01-03T23:01:52.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "ROSÉ",
+              "type": "artist"
+            }
+          ],
+          "name": "rosie",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "ROSÉ",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 169917,
+        "explicit": false,
+        "id": "5vNRhkKd0yEAg8suGBpjeY",
+        "is_local": false,
+        "name": "APT.",
+        "popularity": 83,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:5vNRhkKd0yEAg8suGBpjeY"
+      },
+      "played_at": "2025-01-03T09:09:41.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Kendrick Lamar",
+              "type": "artist"
+            }
+          ],
+          "name": "GNX",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Kendrick Lamar",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 177598,
+        "explicit": true,
+        "id": "2CGNAOSuO1MEFCbBRgUzjd",
+        "is_local": false,
+        "name": "Luther",
+        "popularity": 86,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:2CGNAOSuO1MEFCbBRgUzjd"
+      },
+      "played_at": "2025-01-03T06:54:00.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "ROSÉ",
+              "type": "artist"
+            }
+          ],
+          "name": "rosie",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "ROSÉ",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 169917,
+        "explicit": false,
+        "id": "5vNRhkKd0yEAg8suGBpjeY",
+        "is_local": false,
+        "name": "APT.",
+        "popularity": 83,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:5vNRhkKd0yEAg8suGBpjeY"
+      },
+      "played_at": "2025-01-02T13:50:08.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Sabrina Carpenter",
+              "type": "artist"
+            }
+          ],
+          "name": "Short n' Sweet",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Sabrina Carpenter",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 175459,
+        "explicit": false,
+        "id": "2qSkIjg1o9h3YT9RAgYN75",
+        "is_local": false,
+        "name": "Espresso",
+        "popularity": 81,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:2qSkIjg1o9h3YT9RAgYN75"
+      },
+      "played_at": "2025-01-02T12:04:33.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Billie Eilish",
+              "type": "artist"
+            }
+          ],
+          "name": "HIT ME HARD AND SOFT",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Billie Eilish",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 210373,
+        "explicit": false,
+        "id": "6dOtVTDdiauQNBQEDOtlAB",
+        "is_local": false,
+        "name": "Birds of a Feather",
+        "popularity": 82,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:6dOtVTDdiauQNBQEDOtlAB"
+      },
+      "played_at": "2024-12-31T21:29:53.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Lady Gaga",
+              "type": "artist"
+            }
+          ],
+          "name": "Die With A Smile",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Lady Gaga",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 251667,
+        "explicit": false,
+        "id": "2plbrEY59IikOBgBGLjaoe",
+        "is_local": false,
+        "name": "Die With A Smile",
+        "popularity": 84,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:2plbrEY59IikOBgBGLjaoe"
+      },
+      "played_at": "2024-12-31T12:47:06.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Sabrina Carpenter",
+              "type": "artist"
+            }
+          ],
+          "name": "Short n' Sweet",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Sabrina Carpenter",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 175459,
+        "explicit": false,
+        "id": "2qSkIjg1o9h3YT9RAgYN75",
+        "is_local": false,
+        "name": "Espresso",
+        "popularity": 81,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:2qSkIjg1o9h3YT9RAgYN75"
+      },
+      "played_at": "2024-12-31T12:13:09.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Billie Eilish",
+              "type": "artist"
+            }
+          ],
+          "name": "HIT ME HARD AND SOFT",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Billie Eilish",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 210373,
+        "explicit": false,
+        "id": "6dOtVTDdiauQNBQEDOtlAB",
+        "is_local": false,
+        "name": "Birds of a Feather",
+        "popularity": 82,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:6dOtVTDdiauQNBQEDOtlAB"
+      },
+      "played_at": "2025-01-04T21:26:14.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "The Weeknd",
+              "type": "artist"
+            }
+          ],
+          "name": "Hurry Up Tomorrow",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "The Weeknd",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 256000,
+        "explicit": false,
+        "id": "0FIDCNYYjNvPVimz5icugS",
+        "is_local": false,
+        "name": "Timeless",
+        "popularity": 85,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:0FIDCNYYjNvPVimz5icugS"
+      },
+      "played_at": "2025-01-04T16:01:47.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "ROSÉ",
+              "type": "artist"
+            }
+          ],
+          "name": "rosie",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "ROSÉ",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 169917,
+        "explicit": false,
+        "id": "5vNRhkKd0yEAg8suGBpjeY",
+        "is_local": false,
+        "name": "APT.",
+        "popularity": 83,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:5vNRhkKd0yEAg8suGBpjeY"
+      },
+      "played_at": "2025-01-03T21:59:00.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "The Weeknd",
+              "type": "artist"
+            }
+          ],
+          "name": "Hurry Up Tomorrow",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "The Weeknd",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 256000,
+        "explicit": false,
+        "id": "0FIDCNYYjNvPVimz5icugS",
+        "is_local": false,
+        "name": "Timeless",
+        "popularity": 85,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:0FIDCNYYjNvPVimz5icugS"
+      },
+      "played_at": "2025-01-03T15:22:41.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Kendrick Lamar",
+              "type": "artist"
+            }
+          ],
+          "name": "GNX",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Kendrick Lamar",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 177598,
+        "explicit": true,
+        "id": "2CGNAOSuO1MEFCbBRgUzjd",
+        "is_local": false,
+        "name": "Luther",
+        "popularity": 86,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:2CGNAOSuO1MEFCbBRgUzjd"
+      },
+      "played_at": "2025-01-03T14:55:02.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Chappell Roan",
+              "type": "artist"
+            }
+          ],
+          "name": "Good Luck, Babe!",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Chappell Roan",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 218423,
+        "explicit": false,
+        "id": "0WbMK4wrZ1wFSty9F7FCgu",
+        "is_local": false,
+        "name": "Good Luck, Babe!",
+        "popularity": 88,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:0WbMK4wrZ1wFSty9F7FCgu"
+      },
+      "played_at": "2025-01-03T14:18:10.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "ROSÉ",
+              "type": "artist"
+            }
+          ],
+          "name": "rosie",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "ROSÉ",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 169917,
+        "explicit": false,
+        "id": "5vNRhkKd0yEAg8suGBpjeY",
+        "is_local": false,
+        "name": "APT.",
+        "popularity": 83,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:5vNRhkKd0yEAg8suGBpjeY"
+      },
+      "played_at": "2025-01-03T03:11:18.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Bad Bunny",
+              "type": "artist"
+            }
+          ],
+          "name": "DeBÍ TiRAR MÁS FOToS",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Bad Bunny",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 237240,
+        "explicit": true,
+        "id": "3sK8wGT43QFpWrvNQsrQya",
+        "is_local": false,
+        "name": "DtMF",
+        "popularity": 87,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:3sK8wGT43QFpWrvNQsrQya"
+      },
+      "played_at": "2025-01-02T20:19:49.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Bad Bunny",
+              "type": "artist"
+            }
+          ],
+          "name": "DeBÍ TiRAR MÁS FOToS",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Bad Bunny",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 237240,
+        "explicit": true,
+        "id": "3sK8wGT43QFpWrvNQsrQya",
+        "is_local": false,
+        "name": "DtMF",
+        "popularity": 87,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:3sK8wGT43QFpWrvNQsrQya"
+      },
+      "played_at": "2025-01-02T14:01:28.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Lady Gaga",
+              "type": "artist"
+            }
+          ],
+          "name": "Die With A Smile",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Lady Gaga",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 251667,
+        "explicit": false,
+        "id": "2plbrEY59IikOBgBGLjaoe",
+        "is_local": false,
+        "name": "Die With A Smile",
+        "popularity": 84,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:2plbrEY59IikOBgBGLjaoe"
+      },
+      "played_at": "2025-01-02T13:10:15.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "ROSÉ",
+              "type": "artist"
+            }
+          ],
+          "name": "rosie",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "ROSÉ",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 169917,
+        "explicit": false,
+        "id": "5vNRhkKd0yEAg8suGBpjeY",
+        "is_local": false,
+        "name": "APT.",
+        "popularity": 83,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:5vNRhkKd0yEAg8suGBpjeY"
+      },
+      "played_at": "2025-01-02T06:02:54.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Lady Gaga",
+              "type": "artist"
+            }
+          ],
+          "name": "Die With A Smile",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Lady Gaga",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 251667,
+        "explicit": false,
+        "id": "2plbrEY59IikOBgBGLjaoe",
+        "is_local": false,
+        "name": "Die With A Smile",
+        "popularity": 84,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:2plbrEY59IikOBgBGLjaoe"
+      },
+      "played_at": "2025-01-02T04:46:01.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Chappell Roan",
+              "type": "artist"
+            }
+          ],
+          "name": "Good Luck, Babe!",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Chappell Roan",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 218423,
+        "explicit": false,
+        "id": "0WbMK4wrZ1wFSty9F7FCgu",
+        "is_local": false,
+        "name": "Good Luck, Babe!",
+        "popularity": 88,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:0WbMK4wrZ1wFSty9F7FCgu"
+      },
+      "played_at": "2025-01-02T00:55:50.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Billie Eilish",
+              "type": "artist"
+            }
+          ],
+          "name": "HIT ME HARD AND SOFT",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Billie Eilish",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 210373,
+        "explicit": false,
+        "id": "6dOtVTDdiauQNBQEDOtlAB",
+        "is_local": false,
+        "name": "Birds of a Feather",
+        "popularity": 82,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:6dOtVTDdiauQNBQEDOtlAB"
+      },
+      "played_at": "2025-01-01T23:40:21.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "ROSÉ",
+              "type": "artist"
+            }
+          ],
+          "name": "rosie",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "ROSÉ",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 169917,
+        "explicit": false,
+        "id": "5vNRhkKd0yEAg8suGBpjeY",
+        "is_local": false,
+        "name": "APT.",
+        "popularity": 83,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:5vNRhkKd0yEAg8suGBpjeY"
+      },
+      "played_at": "2025-01-01T16:31:01.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Bad Bunny",
+              "type": "artist"
+            }
+          ],
+          "name": "DeBÍ TiRAR MÁS FOToS",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Bad Bunny",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 237240,
+        "explicit": true,
+        "id": "3sK8wGT43QFpWrvNQsrQya",
+        "is_local": false,
+        "name": "DtMF",
+        "popularity": 87,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:3sK8wGT43QFpWrvNQsrQya"
+      },
+      "played_at": "2024-12-31T11:02:14.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Lady Gaga",
+              "type": "artist"
+            }
+          ],
+          "name": "Die With A Smile",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Lady Gaga",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 251667,
+        "explicit": false,
+        "id": "2plbrEY59IikOBgBGLjaoe",
+        "is_local": false,
+        "name": "Die With A Smile",
+        "popularity": 84,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:2plbrEY59IikOBgBGLjaoe"
+      },
+      "played_at": "2024-12-30T20:30:58.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Kendrick Lamar",
+              "type": "artist"
+            }
+          ],
+          "name": "GNX",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Kendrick Lamar",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 177598,
+        "explicit": true,
+        "id": "2CGNAOSuO1MEFCbBRgUzjd",
+        "is_local": false,
+        "name": "Luther",
+        "popularity": 86,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:2CGNAOSuO1MEFCbBRgUzjd"
+      },
+      "played_at": "2024-12-30T15:21:34.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Lady Gaga",
+              "type": "artist"
+            }
+          ],
+          "name": "Die With A Smile",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Lady Gaga",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 251667,
+        "explicit": false,
+        "id": "2plbrEY59IikOBgBGLjaoe",
+        "is_local": false,
+        "name": "Die With A Smile",
+        "popularity": 84,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:2plbrEY59IikOBgBGLjaoe"
+      },
+      "played_at": "2024-12-30T12:23:18.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Sabrina Carpenter",
+              "type": "artist"
+            }
+          ],
+          "name": "Short n' Sweet",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Sabrina Carpenter",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 175459,
+        "explicit": false,
+        "id": "2qSkIjg1o9h3YT9RAgYN75",
+        "is_local": false,
+        "name": "Espresso",
+        "popularity": 81,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:2qSkIjg1o9h3YT9RAgYN75"
+      },
+      "played_at": "2024-12-30T02:20:50.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Bad Bunny",
+              "type": "artist"
+            }
+          ],
+          "name": "DeBÍ TiRAR MÁS FOToS",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Bad Bunny",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 237240,
+        "explicit": true,
+        "id": "3sK8wGT43QFpWrvNQsrQya",
+        "is_local": false,
+        "name": "DtMF",
+        "popularity": 87,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:3sK8wGT43QFpWrvNQsrQya"
+      },
+      "played_at": "2025-01-03T08:53:30.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "The Weeknd",
+              "type": "artist"
+            }
+          ],
+          "name": "Hurry Up Tomorrow",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "The Weeknd",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 256000,
+        "explicit": false,
+        "id": "0FIDCNYYjNvPVimz5icugS",
+        "is_local": false,
+        "name": "Timeless",
+        "popularity": 85,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:0FIDCNYYjNvPVimz5icugS"
+      },
+      "played_at": "2025-01-02T19:34:34.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Chappell Roan",
+              "type": "artist"
+            }
+          ],
+          "name": "Good Luck, Babe!",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Chappell Roan",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 218423,
+        "explicit": false,
+        "id": "0WbMK4wrZ1wFSty9F7FCgu",
+        "is_local": false,
+        "name": "Good Luck, Babe!",
+        "popularity": 88,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:0WbMK4wrZ1wFSty9F7FCgu"
+      },
+      "played_at": "2025-01-02T17:32:25.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Sabrina Carpenter",
+              "type": "artist"
+            }
+          ],
+          "name": "Short n' Sweet",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Sabrina Carpenter",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 175459,
+        "explicit": false,
+        "id": "2qSkIjg1o9h3YT9RAgYN75",
+        "is_local": false,
+        "name": "Espresso",
+        "popularity": 81,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:2qSkIjg1o9h3YT9RAgYN75"
+      },
+      "played_at": "2025-01-02T01:53:15.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Chappell Roan",
+              "type": "artist"
+            }
+          ],
+          "name": "Good Luck, Babe!",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Chappell Roan",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 218423,
+        "explicit": false,
+        "id": "0WbMK4wrZ1wFSty9F7FCgu",
+        "is_local": false,
+        "name": "Good Luck, Babe!",
+        "popularity": 88,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:0WbMK4wrZ1wFSty9F7FCgu"
+      },
+      "played_at": "2024-12-31T19:27:04.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Kendrick Lamar",
+              "type": "artist"
+            }
+          ],
+          "name": "GNX",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Kendrick Lamar",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 177598,
+        "explicit": true,
+        "id": "2CGNAOSuO1MEFCbBRgUzjd",
+        "is_local": false,
+        "name": "Luther",
+        "popularity": 86,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:2CGNAOSuO1MEFCbBRgUzjd"
+      },
+      "played_at": "2024-12-31T14:20:56.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Bad Bunny",
+              "type": "artist"
+            }
+          ],
+          "name": "DeBÍ TiRAR MÁS FOToS",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Bad Bunny",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 237240,
+        "explicit": true,
+        "id": "3sK8wGT43QFpWrvNQsrQya",
+        "is_local": false,
+        "name": "DtMF",
+        "popularity": 87,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:3sK8wGT43QFpWrvNQsrQya"
+      },
+      "played_at": "2024-12-31T09:54:35.000Z",
+      "context": null
+    },
+    {
+      "track": {
+        "album": {
+          "album_type": "album",
+          "artists": [
+            {
+              "name": "Billie Eilish",
+              "type": "artist"
+            }
+          ],
+          "name": "HIT ME HARD AND SOFT",
+          "release_date": "2024-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "type": "album",
+          "images": [
+            {
+              "height": 640,
+              "width": 640
+            }
+          ]
+        },
+        "artists": [
+          {
+            "name": "Billie Eilish",
+            "type": "artist"
+          }
+        ],
+        "disc_number": 1,
+        "duration_ms": 210373,
+        "explicit": false,
+        "id": "6dOtVTDdiauQNBQEDOtlAB",
+        "is_local": false,
+        "name": "Birds of a Feather",
+        "popularity": 82,
+        "track_number": 1,
+        "type": "track",
+        "uri": "spotify:track:6dOtVTDdiauQNBQEDOtlAB"
+      },
+      "played_at": "2024-12-30T20:54:47.000Z",
+      "context": {
+        "type": "playlist",
+        "uri": "spotify:playlist:37i9dQZF1DXcBWIGoYBM5M"
+      }
+    }
+  ],
+  "next": null,
+  "cursors": {
+    "after": "1735600000000",
+    "before": "1735000000000"
+  },
+  "limit": 50,
+  "href": "https://api.spotify.com/v1/me/player/recently-played?limit=50"
+}

@@ -1,11 +1,41 @@
 Package: WorldWrapped
-Title: What the Package Does (One Line, Title Case)
+Title: Spotify Wrapped for the Planet, in the 'taiga Lumen' Design
 Version: 0.0.0.9000
-Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
-License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
-    license
+Authors@R:
+    person("WorldWrapped", "authors", role = c("aut", "cre"),
+           email = "worldwrapped@example.org")
+Description: The daily 'Spotify' Top 50 charts of 72 markets, told as a
+    story deck, a scroll-driven journey and explorable chapters. An events lab
+    tests whether news, holidays, releases or any event coincided with changes
+    in what the charts sounded like; an exploratory-analysis chapter checks and
+    compares user data (CSV or JSON, including 'Spotify' streaming histories);
+    a news desk groups stories from several sources with coverage indicators.
+    Ships as a 'Shiny' app and as one standalone HTML file.
+License: MIT + file LICENSE
 Encoding: UTF-8
+Language: en-GB
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 8.0.0
+RoxygenNote: 7.3.1
+Depends:
+    R (>= 4.1)
+Imports:
+    dplyr (>= 1.1.0),
+    grDevices,
+    htmltools (>= 0.5.0),
+    jsonlite,
+    shiny (>= 1.7.0),
+    stats,
+    tibble,
+    tidyr,
+    tools,
+    utils
+Suggests:
+    arrow,
+    curl,
+    jpeg,
+    magick,
+    taiga,
+    testthat (>= 3.0.0),
+    withr,
+    xml2
+Config/testthat/edition: 3

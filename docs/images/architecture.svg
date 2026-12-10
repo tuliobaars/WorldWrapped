@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <radialGradient id="bg" cx="0.72" cy="0.05" r="1.1">
+      <stop offset="0" stop-color="#18223d"/>
+      <stop offset="0.58" stop-color="#0b0d13"/>
+    </radialGradient>
+    <linearGradient id="logo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2997ff"/>
+      <stop offset="0.55" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2997ff"/>
+    </marker>
+    <marker id="arrowPink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#ec4899"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#34d399"/>
+    </marker>
+    <style>
+      .title { font-size: 26px; font-weight: 800; fill: #eef0f6; letter-spacing: -0.02em; }
+      .sub { font-size: 13.5px; fill: #9aa3b8; }
+      .panel-title { font-size: 13.5px; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; }
+      .card { fill: #141824; stroke: rgba(255,255,255,0.10); stroke-width: 1; }
+      .h { font-size: 14px; font-weight: 750; fill: #eef0f6; }
+      .t { font-size: 11.8px; fill: #b8bfd0; }
+      .f { font-size: 10.5px; fill: #7d869b; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .num { font-size: 12.5px; font-weight: 800; fill: #0b0d13; }
+      .lab { font-size: 11.5px; font-weight: 700; fill: #60a5fa; }
+      .labp { font-size: 11.5px; font-weight: 700; fill: #f472b6; }
+      .labg { font-size: 11px; font-weight: 600; fill: #9aa3b8; }
+      .flowBlue { stroke: #2997ff; stroke-width: 2.1; fill: none; }
+      .flowPink { stroke: #ec4899; stroke-width: 2.1; fill: none; }
+      .flowTeal { stroke: #34d399; stroke-width: 2.1; fill: none; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="660" fill="url(#bg)"/>
+
+  <!-- Header -->
+  <rect x="30" y="24" width="38" height="38" rx="10" fill="url(#logo)"/>
+  <circle cx="49" cy="43" r="11" fill="none" stroke="#0b0d13" stroke-width="2.4"/>
+  <ellipse cx="49" cy="43" rx="5.5" ry="11" fill="none" stroke="#0b0d13" stroke-width="1.8"/>
+  <line x1="38" y1="43" x2="60" y2="43" stroke="#0b0d13" stroke-width="1.8"/>
+  <text x="80" y="45" class="title">How WorldWrapped works</text>
+  <text x="80" y="66" class="sub">R builds a cached bundle once  ·  parity JS engines run event studies, EDA and your Spotify history locally</text>
+
+  <!-- Column 1: Data Sources -->
+  <rect x="30" y="102" width="222" height="410" rx="18" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.10)"/>
+  <text x="48" y="130" class="panel-title" fill="#cfd5e4">Inputs &amp; Feeds</text>
+
+  <rect x="46" y="146" width="190" height="74" rx="11" class="card"/>
+  <text x="58" y="170" class="h">Spotify Top 50</text>
+  <text x="58" y="188" class="t">72 countries · 583 days</text>
+  <text x="58" y="206" class="f">spotify_dataset.parquet</text>
+
+  <rect x="46" y="232" width="190" height="76" rx="11" class="card"/>
+  <text x="58" y="256" class="h">Events &amp; News</text>
+  <text x="58" y="274" class="t">64 events · 19 outlets</text>
+  <text x="58" y="292" class="f">events/ · articles.csv.gz</text>
+
+  <rect x="46" y="320" width="190" height="76" rx="11" class="card"/>
+  <text x="58" y="344" class="h">Markets &amp; Media</text>
+  <text x="58" y="362" class="t">15 indexes · 256px art</text>
+  <text x="58" y="380" class="f">Stooq CSV · 30s audio</text>
+
+  <rect x="46" y="408" width="190" height="86" rx="11" fill="rgba(236,72,153,0.08)" stroke="#ec4899" stroke-opacity="0.5"/>
+  <text x="58" y="432" class="h">Your Private Files</text>
+  <text x="58" y="450" class="t">Spotify ZIP / CSV / JSON</text>
+  <text x="58" y="468" class="t">local browser memory</text>
+  <text x="58" y="484" class="f">Streaming_History_*.json</text>
+
+  <!-- Column 2: R Package Pipeline -->
+  <rect x="292" y="102" width="400" height="410" rx="18" fill="rgba(41,151,255,0.07)" stroke="#2997ff" stroke-opacity="0.55"/>
+  <text x="314" y="130" class="panel-title" fill="#60a5fa">R Package Pipeline  ·  WorldWrapped</text>
+
+  <g>
+    <rect x="312" y="146" width="360" height="74" rx="12" class="card"/>
+    <circle cx="336" cy="183" r="13" fill="#60a5fa"/><text x="336" y="187.5" class="num" text-anchor="middle">1</text>
+    <text x="358" y="170" class="h">Clean &amp; Bundle Periods</text>
+    <text x="358" y="188" class="t">split GLOBAL, points, reach &amp; 17 story cards</text>
+    <text x="358" y="206" class="f">R/data.R · R/analysis.R · R/story_slides.R</text>
+  </g>
+
+  <g>
+    <rect x="312" y="232" width="360" height="74" rx="12" class="card"/>
+    <circle cx="336" cy="269" r="13" fill="#60a5fa"/><text x="336" y="273.5" class="num" text-anchor="middle">2</text>
+    <text x="358" y="256" class="h">Events Lab &amp; News Desk</text>
+    <text x="358" y="274" class="t">DiD + max-stat placebo · spikes &amp; framing</text>
+    <text x="358" y="292" class="f">R/events.R · R/news.R · R/news_desk.R</text>
+  </g>
+
+  <g>
+    <rect x="312" y="318" width="360" height="74" rx="12" class="card"/>
+    <circle cx="336" cy="355" r="13" fill="#60a5fa"/><text x="336" y="359.5" class="num" text-anchor="middle">3</text>
+    <text x="358" y="342" class="h">Catalogue, Stocks &amp; Media</text>
+    <text x="358" y="360" class="t">23k-song lookup · 15 indexes · cover cache</text>
+    <text x="358" y="378" class="f">R/you.R · R/stocks.R · R/media.R</text>
+  </g>
+
+  <g>
+    <rect x="312" y="404" width="360" height="88" rx="12" class="card"/>
+    <circle cx="336" cy="448" r="13" fill="#a78bfa"/><text x="336" y="452.5" class="num" text-anchor="middle">4</text>
+    <text x="358" y="430" class="h">MD5 Cache &amp; Taiga Payload</text>
+    <text x="358" y="448" class="t">1st build ~90s, warm ~2s · cached markup</text>
+    <text x="358" y="466" class="t">+ JSON payload shared across both hosts</text>
+    <text x="358" y="482" class="f">R/cache.R · R/page.R · R/delivery.R</text>
+  </g>
+
+  <path d="M492 220 v12" class="flowBlue" marker-end="url(#arrowBlue)"/>
+  <path d="M492 306 v12" class="flowBlue" marker-end="url(#arrowBlue)"/>
+  <path d="M492 392 v12" class="flowBlue" marker-end="url(#arrowBlue)"/>
+
+  <!-- Column 3: Taiga Lumen Front End -->
+  <rect x="782" y="102" width="388" height="410" rx="18" fill="rgba(168,85,247,0.07)" stroke="#a855f7" stroke-opacity="0.55"/>
+  <text x="802" y="130" class="panel-title" fill="#c99bff">Taiga Lumen UI  ·  Browser</text>
+
+  <rect x="802" y="146" width="348" height="106" rx="12" class="card"/>
+  <text x="818" y="172" class="h">Story Deck &amp; Chapters</text>
+  <text x="818" y="191" class="t">17 autoplay cards, 72-dot Journey, Countries,</text>
+  <text x="818" y="209" class="t">News Desk, Stock Markets &amp; 30s preview dock</text>
+  <text x="818" y="227" class="t">Cinema (dark) + Paper (light) · lazy SVG</text>
+  <text x="818" y="243" class="f">worldwrapped.js · news.js · stocks.js</text>
+
+  <rect x="802" y="266" width="348" height="108" rx="12" class="card"/>
+  <text x="818" y="292" class="h">Client-Side Parity Engines</text>
+  <text x="818" y="311" class="t">Events DiD &amp; placebo tests (1e-9 R parity)</text>
+  <text x="818" y="329" class="t">Explore CSV/JSON security validator &amp; lags</text>
+  <text x="818" y="347" class="t">You: ZIP reader, mood &amp; taste twins</text>
+  <text x="818" y="364" class="f">engine.js · eda-engine.js · you-engine.js</text>
+
+  <rect x="802" y="388" width="348" height="104" rx="12" fill="rgba(52,211,153,0.07)" stroke="#34d399" stroke-opacity="0.55"/>
+  <text x="818" y="414" class="h">Unified Transport Layer</text>
+  <text x="818" y="433" class="t">reads data-mode on the root element:</text>
+  <text x="818" y="451" class="t">ShinyTransport (on-demand RPC) or</text>
+  <text x="818" y="469" class="t">LocalTransport (embedded JSON, offline)</text>
+  <text x="818" y="484" class="f">taiga DLV-11 · input$ww_msg</text>
+
+  <!-- Arrows between columns -->
+  <path d="M252 268 H292" class="flowBlue" marker-end="url(#arrowBlue)"/>
+  <path d="M692 268 C 724 268, 744 210, 782 210" class="flowBlue" marker-end="url(#arrowBlue)"/>
+  <text x="738" y="196" class="lab" text-anchor="middle">HTML + JSON</text>
+  <text x="738" y="211" class="labg" text-anchor="middle">bundle</text>
+
+  <path d="M236 458 C 280 540, 740 540, 798 332" class="flowPink" marker-end="url(#arrowPink)"/>
+  <text x="536" y="534" class="labp" text-anchor="middle">user ZIP / CSV / JSON stays local in browser memory</text>
+
+  <!-- Bottom Delivery Panel -->
+  <rect x="30" y="556" width="1140" height="82" rx="18" fill="rgba(52,211,153,0.08)" stroke="#34d399" stroke-opacity="0.6"/>
+  <text x="52" y="584" class="panel-title" fill="#6ee7b7">Dual Delivery  ·  One Front End, Two Hosts</text>
+
+  <rect x="52" y="594" width="530" height="32" rx="8" class="card"/>
+  <text x="317" y="614" class="t" text-anchor="middle"><tspan fill="#eef0f6" font-weight="700">Shiny App</tspan> · run_app() — 23k search, live news &amp; stock fetch</text>
+
+  <rect x="598" y="594" width="550" height="32" rx="8" class="card"/>
+  <text x="873" y="614" class="t" text-anchor="middle"><tspan fill="#eef0f6" font-weight="700">Offline HTML</tspan> · tools/build.R → dist/worldwrapped.html (~5.1 MB)</text>
+
+  <path d="M976 512 v44" class="flowTeal" marker-end="url(#arrowTeal)"/>
+</svg>
